@@ -1,0 +1,19 @@
+# Python
+__pycache__/
+*.pyc
+
+# Virtual Environment
+.venv/
+venv/
+
+# Secrets
+.env
+
+# Generated Reports
+reports/*.txt
+
+# VS Code
+.vscode/
+
+# macOS
+.DS_Store

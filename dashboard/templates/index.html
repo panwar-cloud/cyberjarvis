@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+
+    <title>CyberJarvis SOC Dashboard</title>
+
+    <style>
+
+        body {
+            background-color: #121212;
+            color: white;
+            font-family: Arial;
+            margin: 30px;
+        }
+
+        .card {
+            background: #1e1e1e;
+            padding: 15px;
+            margin-bottom: 15px;
+            border-radius: 8px;
+        }
+
+        .high {
+            border-left: 6px solid red;
+        }
+
+        .medium {
+            border-left: 6px solid orange;
+        }
+
+        .stats {
+            display: flex;
+            gap: 20px;
+        }
+
+    </style>
+
+</head>
+
+<body>
+
+    <h1>🛡 CyberJarvis SOC Dashboard</h1>
+
+    <div class="stats">
+
+        <div class="card">
+            <h2>HIGH Alerts</h2>
+            <h1>{{ high_count }}</h1>
+        </div>
+
+        <div class="card">
+            <h2>MEDIUM Alerts</h2>
+            <h1>{{ medium_count }}</h1>
+        </div>
+
+    </div>
+
+    <h2>Recent Incidents</h2>
+
+    {% for incident in incidents %}
+
+        {% if "[HIGH]" in incident %}
+            <div class="card high">
+        {% else %}
+            <div class="card medium">
+        {% endif %}
+
+            <pre>{{ incident }}</pre>
+
+        </div>
+
+    {% endfor %}
+
+</body>
+
+</html>

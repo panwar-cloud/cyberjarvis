@@ -1,0 +1,31 @@
+                  CyberJarvis
+
+                     OBSERVE
+                         │
+      ┌──────────────────┴──────────────────┐
+      │                                     │
+ Network Monitor                     Log Analysis
+      │                                     │
+      └───────────────┬─────────────────────┘
+                      │
+                    REASON
+                      │
+              VirusTotal Lookup
+                      │
+              MITRE ATT&CK Mapping
+                      │
+                    DECIDE
+                      │
+                 Risk Engine
+                      │
+                      ACT
+                      │
+        Incident Creation + Voice Alert
+                      │
+                    REPORT
+                      │
+         Dashboard + Daily Reports
+                      │
+                    LEARN
+                      │
+            known_threats.txt
